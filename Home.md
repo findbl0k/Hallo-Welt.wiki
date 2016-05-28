@@ -4,7 +4,7 @@ Welcome to the Hallo-Welt wiki!
 
 Read some dumb stuff below:
 
-http://fm.cnbc.com/applications/cnbc.com/resources/img/editorial/2014/10/08/102070813-bitcoin-bearwhale.1910x1000.jpg
+![Figure 1: the slaying of the bearwhale](http://fm.cnbc.com/applications/cnbc.com/resources/img/editorial/2014/10/08/102070813-bitcoin-bearwhale.1910x1000.jpg)
 
 
 ###Block quotes
