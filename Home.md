@@ -9,4 +9,6 @@ This is a block quote:
 
 > woah, just like reddit style!
 
+## Code
 
+    This is code!
