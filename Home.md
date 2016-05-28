@@ -4,12 +4,12 @@ Welcome to the Hallo-Welt wiki!
 
 Read some dumb stuff below:
 
-##Block quotes
+###Block quotes
 This is a block quote:
 
 > woah, just like reddit style!
 
-## Code
+### Code
 
     This is code!
     <Html>
