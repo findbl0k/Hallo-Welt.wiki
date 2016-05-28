@@ -1,9 +1,12 @@
 Welcome to the Hallo-Welt wiki!
 
-# Header 1
+# Stuff
 
+Read some dumb stuff below:
+
+##Block quotes
 This is a block quote:
 
 > woah, just like reddit style!
 
-##Header 2
+
